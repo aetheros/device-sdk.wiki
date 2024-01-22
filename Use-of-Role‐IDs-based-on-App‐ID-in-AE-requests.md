@@ -34,11 +34,11 @@ AE's should include their roleID in requests that may require access control ver
 For example, if the AE's App-ID is "NFloatingNeutralApp", then they request's json content would include the following `rids` attribute:
 ```json
 {
-  rids: [ "app-id@NFloatingNeutralApp" ]
+  "rids": [ "app-id@NFloatingNeutralApp" ]
 }
 ```
 When using the Device SDK, which provides an `m2m::Request` class for constructing a request, the code for adding the Role ID looks like this:
-```
+```cpp
 m2m::AppEntity appEntity;
 ...
 m2m::Request request = appEntity.newRequest(xsd::m2m::Operation::Create, ...);
