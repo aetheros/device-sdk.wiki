@@ -2,8 +2,8 @@ Once an application is compiled and ready for deployment via AOS UI, use
 the following process to create and sign a package that can then be
 uploaded.  
 
-If the application is a oneM2M AE, and has not yet been registered in
-AOS, first obtain the credential ID and code signing tokens.
+If the application is a oneM2M AE and has not yet been registered in
+AOS, first obtain the credential ID, otherwise skip to Code Signing Tokens.
 
 ### **AE Registration Credentials (Optional)**
 
