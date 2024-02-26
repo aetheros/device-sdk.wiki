@@ -1,5 +1,3 @@
-# Code Signing an App for AOS UI Import
-
 Once an application is compiled and ready for deployment via AOS UI, use
 the following process to create and sign a package that can then be
 uploaded.  
@@ -153,28 +151,3 @@ or run the SDK subshell (/usr/local/aos-esr1k-x86_64/aossdkshell)
     ``` java
     Updated aos_sample_app-1.0.aos
     ```
-
-## Attachments:
-
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[Screenshot from 2024-01-31
-14-13-24.png](attachments/1840971782/1840807941.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[Screenshot from 2024-01-31
-14-23-59.png](attachments/1840971782/1840807948.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[Screenshot from 2024-01-31
-14-24-41.png](attachments/1840971782/1840775171.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[Screenshot from 2024-01-31
-14-25-54.png](attachments/1840971782/1841037325.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[1.png](attachments/1840971782/1870069777.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[1.png](attachments/1840971782/1870233618.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[2.png](attachments/1840971782/1870168067.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[3.png](attachments/1840971782/1870135300.png) (image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[4.png](attachments/1840971782/1869938697.png) (image/png)  
