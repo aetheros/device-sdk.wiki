@@ -5,7 +5,7 @@ uploaded.
 If the application is a oneM2M AE, and has not yet been registered in
 AOS, first obtain the credential ID and code signing tokens.
 
-### **AE Registration Credentials (Optional):**
+### **AE Registration Credentials (Optional)**
 
 In AOS UI:
 
@@ -48,7 +48,7 @@ data-linked-resource-container-version="1"
 data-media-id="1c158806-2626-4849-87cd-8d23f1e34b9f"
 data-media-type="file" width="760" alt="2.png" />
 
-### **Code Signing Tokens:**
+### **Code Signing Tokens**
 
 In AOS UI:
 
@@ -89,7 +89,7 @@ data-linked-resource-container-version="1"
 data-media-id="d61f0ae0-6a37-46fa-8d53-ab4daff163cd"
 data-media-type="file" width="760" alt="4.png" />
 
-### Certificate Signing Request:
+### Certificate Signing Request
 
 In a terminal at the same directory as the app binary and manifest.json:
 
