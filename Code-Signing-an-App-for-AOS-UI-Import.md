@@ -31,7 +31,7 @@ data-media-id="14236684-54f3-4995-9068-fc034b9078c6"
 data-media-type="file" width="760" alt="1.png" />
 
 -   Copy the **Application Credential ID** and paste it into a file
-    named “**credential_id**” in the same directory as the application
+    named “**credential-id**” in the same directory as the application
     binary
 
 <img src="attachments/1840971782/1870168067.png?width=760"
