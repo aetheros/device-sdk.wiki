@@ -14,9 +14,11 @@ $ adb devices
 192.168.225.1:5555	device
 ```
 
+If `192.168.225.1:5555` is the only device listed, then the `-s` option is not necessary when using `adb` or `aosapp`.  Otherwise, use `-s 192.168.225.1:5555` to specify which device is being addressed.
+
 To open a shell on the device, use the `adb -s 192.168.225.1:5555 shell`.
 
-When using `aosapp` for app management, pass the `-s 192.168.225.1:5555` option to `aosapp`. For example:
+`aosapp` also accepts the `-s` option. For example:
 ```
 {aossdk} bryan@platypus:~/code/git/aos-metering-app$ aosapp -s 192.168.225.1:5555 activate
 aos_metering_app running      [ok]
