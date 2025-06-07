@@ -47,4 +47,7 @@ In the field, a device hosts an MN-CSE.  Co-resident apps on the device may regi
 
 Additional devices in the field may join an MN-CSE's network (for example by associating to the Wi-Fi AP of the hosting device).  They can then register as an ADN-AE with the local MN-CSE.
 
-![CSE and AE overview](https://drive.google.com/file/d/1s7w7mine3AMo3eiO1psduOf6gvO2K5ii/view?usp=drive_link)
+<!--![oneM2M_CSE_AE drawio](https://github.com/user-attachments/assets/674691dc-2414-4eeb-a6f9-19f7d59383bd)-->
+
+![oneM2M_CSE_AE_sm drawio](https://github.com/user-attachments/assets/6e6f1474-5d58-4770-900f-e9f67ecff49c)
+
