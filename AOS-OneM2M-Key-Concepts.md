@@ -43,7 +43,7 @@ AOS currently implements aspects of Release 2 of the oneM2M specification.
 
 The IN-CSE is the central server to which MN-CSEs and IN-AEs register and use its services.
 
-In the field, a device hosts an MN-CSE.  Co-resident apps on the device may register as AEs with the MN-CSE to gain access to oneM2M services provided locally and in the cloud.
+In the field, a device hosts an MN-CSE.  Co-resident apps on the device may register as MN-AEs with the MN-CSE to gain access to oneM2M services provided locally and in the cloud.
 
 Additional devices in the field may join an MN-CSE's network (for example by associating to the Wi-Fi AP of the hosting device).  They can then register as an ADN-AE with the local MN-CSE.
 
