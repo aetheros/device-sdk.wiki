@@ -21,6 +21,8 @@ AOS currently implements aspects of Release 2 of the oneM2M specification.
 * Field domain: field devices that report to and are managed by the systems in the infrastructure domain
 * CSE: Common Service Entity.  A server that provides oneM2M-related services to client Applications via RESTful APIs
 * AE: Application Entity.  An application that registers with a CSE in order to use its oneM2M-related services
+* AppName: Application Name.  AE's specify their AppName and App-ID when they register.
+* App-ID: Application Identifier.  Uniquely identifies an M2M application.  Registered App-IDs are globally unique.  
 * Infrastructure Node: The node (server) containing the CSE in the infrastructure domain
 * Middle Node: A field device that contains a CSE
 * IN-CSE: the CSE in the infrastructure domain
