@@ -94,17 +94,18 @@ data-media-type="file" width="760" alt="4.png" />
 In a terminal at the same directory as the app binary and manifest.json:
 
 Make sure the SDK environment is sourced (.
-/usr/local/aos-esr1k-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi)
-or run the SDK subshell (/usr/local/aos-esr1k-x86_64/aossdkshell)
+AOSSDKPATH/environment-setup-*)
+or run the SDK subshell (AOSSDKPATH/aossdkshell)
 
-If policynet-ra.m2m.aos does not currently resolve to the intended AOS
-server, add it to your /etc/hosts file
+The default RA is policynet-ra.m2m.aos.  If this is not the correct RA hostname for your environment, use the --URL option to specify it.
+
+If the hostname of the RA does not resolve to an IP address, you'll either need to specify the IP instead with the --URL option, or add an entry in your /etc/hosts file.
 
 -   Run the following command in the terminal, the app-id is not
     required if running within the same directory as the manifest.json
 
     ``` java
-    aoscsr [--app-id APP_ID] token
+    aoscsr [--app-id APP_ID] [--url URL] token
     example: aoscsr VVV123SSSS444BBBQ 
     ```
 
@@ -124,8 +125,8 @@ server, add it to your /etc/hosts file
 In a terminal at the same directory as the app binary and manifest.json:
 
 Make sure the SDK environment is sourced (.
-/usr/local/aos-esr1k-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi)
-or run the SDK subshell (/usr/local/aos-esr1k-x86_64/aossdkshell)
+AOSSDKPATH/environment-setup-*)
+or run the SDK subshell (AOSSDKPATH/aossdkshell)
 
 -   Run the following command in the terminal to create an aos package
 
