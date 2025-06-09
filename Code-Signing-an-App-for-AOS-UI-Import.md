@@ -97,9 +97,9 @@ Make sure the SDK environment is sourced (.
 AOSSDKPATH/environment-setup-*)
 or run the SDK subshell (AOSSDKPATH/aossdkshell)
 
-The default RA is policynet-ra.m2m.aos.  If this is not the correct RA hostname for your environment, use the --URL option to specify it.
+The default RA is https://policynet-ra.m2m.aos:18090.  If this is not the correct RA url for your environment, use the --URL option to specify it.
 
-If the hostname of the RA does not resolve to an IP address, you'll either need to specify the IP instead with the --URL option, or add an entry in your /etc/hosts file.
+If the hostname of the RA does not resolve to an IP address, you'll either need to use the --URL option and replace the hostname with its IP address in the url, or add an entry in your /etc/hosts file.
 
 -   Run the following command in the terminal, the app-id is not
     required if running within the same directory as the manifest.json
